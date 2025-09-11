@@ -61,7 +61,8 @@ Quando a remuneração não estava explícita, foi utilizada uma estimativa base
 
 ## 👩‍💻 Autoria
 **Dayane Sampaio Nunes**  
-Estudo desenvolvido como parte de trabalho acadêmico no curso de **Análise e Desenvolvimento de Sistemas**.
+- 🔗 [LinkedIn](https://www.linkedin.com/in/dayane-nuness)
+- Estudo desenvolvido como parte de trabalho acadêmico no curso de **Análise e Desenvolvimento de Sistemas**.
 
 ---
 📌 *Este repositório é de caráter informativo e acadêmico. Os dados salariais e tendências refletem o cenário observado no momento da pesquisa.*
